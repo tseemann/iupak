@@ -10,6 +10,8 @@ Decode and display DNA IUPAC code information on the command line
 
 ## Quick Start
 
+<img src="iupak-logo.png" align="right" width="256" alt="iupak logo">
+
 ```
 % iupak
 A=A	C=C	G=G	T=T	
