@@ -42,3 +42,7 @@ setup() {
   run -0 $bin "RANT"
   [[ "${lines[0]}" == '/[AG]A[ACGT]T/' ]]
 }
+@test "RNA string -u" {
+  run -0 $bin -u "GRANT"
+  [[ "${lines[0]}" == '/G[AG]A[ACGU]U/' ]]
+}
