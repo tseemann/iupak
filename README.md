@@ -14,9 +14,9 @@ Decode and display DNA IUPAC code information on the command line
 
 ```
 % iupak
-A=A	C=C	G=G	T=T	
-K=GT	M=AC	R=AG	S=GC	
-W=AT	Y=CT	B=CGT	D=AGT	
+A=A	C=C	G=G	T=T
+K=GT	M=AC	R=AG	S=GC
+W=AT	Y=CT	B=CGT	D=AGT
 H=ACT	V=ACG	N=ACGT
 
 % iupak GRANT
@@ -39,7 +39,6 @@ GRANT
 
 % iupak test/dna.fasta
 WARNING: Input files are not supported yet.
-
 ```
 
 ## Installation
@@ -47,7 +46,7 @@ WARNING: Input files are not supported yet.
 ### Conda
 If you are using [Conda](https://bioconda.github.io/user/install.html)
 ```
-% conda install -c bioconda iupak # COMING SOON
+% conda install -c bioconda iupak
 % iupak -h
 ```
 
