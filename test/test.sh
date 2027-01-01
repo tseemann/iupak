@@ -48,3 +48,8 @@ setup() {
   run -0 $bin -u "GRANT"
   [[ "${lines[0]}" == '/G[AG]A[ACGU]U/' ]]
 }
+@test "Non-IUPAC warning and regex escaping" {
+  run -0 $bin "A/B"
+  [[ "$output" =~ "WARNING:" ]]
+  [[ "$output" =~ '/A\/[CGT]/' ]]
+}

@@ -8,7 +8,7 @@ use Getopt::Std;
 
 #......................................................................................
 
-my $VERSION = '0.6.4';
+my $VERSION = '0.6.5';
 my $EXE = basename($0);
 
  #......................................................................................
@@ -96,10 +96,18 @@ sub dna2regex {
   $dna = uc $dna;
   $dna =~ tr/T/U/ if $opt{'u'};
   my $re = '';
+  my $bad = 0;
   for my $c (split //, $dna) {
-    $c = $tt->{$c} // $c;
-    $re .= length($c)==1 ? $c : "[$c]";
+    if (exists $tt->{$c}) {
+      my $set = $tt->{$c};
+      $re .= length($set)==1 ? $set : "[$set]";
+    }
+    else {
+      $bad++;
+      $re .= quotemeta($c);
+    }
   }
+  wrn("Found $bad non-IUPAC character(s) in '$dna'") if $bad;
   return '/'.$re.'/';
 }
 #.............................................
