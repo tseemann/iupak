@@ -8,7 +8,7 @@ use Getopt::Std;
 
 #......................................................................................
 
-my $VERSION = '0.6.0';
+my $VERSION = '0.6.1';
 my $EXE = basename($0);
 
  #......................................................................................
@@ -51,13 +51,14 @@ $opt{'v'} and print_version();
 # read in map table from bottom of script
 my $tt = load_table();
 
+if ($opt{'t'}) {
+  print_table($tt);
+  exit(0);
+}
+
 # print compact table
 if (not @ARGV) {
   print_table($tt, "=", "\t", "\n");
-}
-
-if ($opt{'t'}) {
-  print_table($tt);
   exit(0);
 }
 

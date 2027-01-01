@@ -30,7 +30,9 @@ setup() {
 }
 @test "Show table -t" {
   run -0 $bin -t
+  [[ "${#lines[@]}" -eq 15 ]]
   [[ "$output" =~ "ACGT" ]]
+  [[ ! "$output" =~ "=" ]]
 }
 @test "Show table -t -u (RNA)" {
   run -0 $bin -t -u
