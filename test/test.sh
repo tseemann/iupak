@@ -21,7 +21,9 @@ setup() {
 }
 @test "No parameters" {
   run -0 $bin
+  [[ "${#lines[@]}" -eq 4 ]]
   [[ "$output" =~ "N=ACGT" ]]
+  [[ ! "${lines[0]}" =~ $'\t'$ ]]
 }
 @test "Bad option" {
   run ! $bin -X

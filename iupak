@@ -8,7 +8,7 @@ use Getopt::Std;
 
 #......................................................................................
 
-my $VERSION = '0.6.3';
+my $VERSION = '0.6.4';
 my $EXE = basename($0);
 
  #......................................................................................
@@ -57,7 +57,7 @@ if ($opt{'t'}) {
 
 # print compact table
 if (not @ARGV) {
-  print_table($tt, "=", "\t", "\n");
+  print_table($tt, "=", 4);
   exit(0);
 }
 
@@ -78,15 +78,17 @@ sub print_version {
 }
 
 sub print_table {
-  my ($tt, $sep, $end,$final) = @_;
+  my ($tt, $sep, $cols) = @_;
   $sep //= "\t";
-  $end //= "\n";
-  $final //= '';
+  $cols //= 1;
   my @sym = sort
     { length($$tt{$a}) <=> length($$tt{$b}) or $a cmp $b } 
     keys %$tt;
-  print map { $_.$sep.$$tt{$_}.$end } @sym;
-  print $final;
+  my @items = map { $_ . $sep . $tt->{$_} } @sym;
+  while (@items) {
+    my @row = splice(@items, 0, $cols);
+    say join("\t", @row);
+  }
 }
 #.............................................
 sub dna2regex {
