@@ -2,13 +2,12 @@
 use 5.32.0;
 use strict;
 use warnings;
-use Data::Dumper;
 use File::Basename;
 use Getopt::Std;
 
 #......................................................................................
 
-my $VERSION = '0.6.5';
+my $VERSION = '0.6.6';
 my $EXE = basename($0);
 
  #......................................................................................
@@ -38,7 +37,7 @@ END
 EOHELP
   exit(0); 
 }
-getopts('hqtuv', \%opt) or exit(-1);
+getopts('hqtuv', \%opt) or exit(2);
 $opt{'h'} and usage();
 #@ARGV or err("Need some DNA sequence");
 $quiet=1 if $opt{'q'};

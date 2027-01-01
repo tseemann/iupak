@@ -26,7 +26,7 @@ setup() {
   [[ ! "${lines[0]}" =~ $'\t'$ ]]
 }
 @test "Bad option" {
-  run ! $bin -X
+  run -2 $bin -X
   [[ "$output" =~ "Unknown option" ]]
   [[ ! "$output" =~ "USAGE" ]]
 }
