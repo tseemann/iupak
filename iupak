@@ -8,7 +8,7 @@ use Getopt::Std;
 
 #......................................................................................
 
-my $VERSION = '0.6.2';
+my $VERSION = '0.6.3';
 my $EXE = basename($0);
 
  #......................................................................................
@@ -34,12 +34,11 @@ OPTIONS
   -q     Quiet mode
   -t     Output full table and exit
   -u     RNA mode, use U instead of T
-  -r     Print corresponding regex
 END
 EOHELP
   exit(0); 
 }
-getopts('hqtruv', \%opt) or exit(-1);
+getopts('hqtuv', \%opt) or exit(-1);
 $opt{'h'} and usage();
 #@ARGV or err("Need some DNA sequence");
 $quiet=1 if $opt{'q'};
