@@ -1,12 +1,12 @@
 [![CI](https://github.com/tseemann/iupak/actions/workflows/CI.yml/badge.svg)](https://github.com/tseemann/iupak/actions/workflows/CI.yml)
 [![Version](https://img.shields.io/github/v/release/tseemann/iupak)](https://github.com/tseemann/iupak/releases)
-[![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.en.html)
 ![Don't judge me](https://img.shields.io/badge/Language-Perl_5-steelblue.svg)
 [![Bioconda Downloads](https://img.shields.io/conda/dn/bioconda/iupak.svg)](https://anaconda.org/bioconda/iupak)
 
 # iupak
 
-Decode and display DNA IUPAC code information
+Decode and display DNA IUPAC code information on the command line
 
 ## Quick Start
 
@@ -36,7 +36,7 @@ GATTACA
 GRANT
 
 % iupak test/dna.fasta
-FIXME
+WARNING: Input files are not supported yet.
 
 ```
 
@@ -46,7 +46,7 @@ FIXME
 If you are using [Conda](https://bioconda.github.io/user/install.html)
 ```
 % conda install -c bioconda iupak # COMING SOON
-$ iupak -h
+% iupak -h
 ```
 
 ### Direct script download
@@ -63,16 +63,16 @@ $ iupak -h
 
 ## Citation
 
-Seemann T, `iupak` **Github** https://github.com/tseemann/iupak
+Seemann T, `iupak` **GitHub** https://github.com/tseemann/iupak
 
 ## Feedback
 
-Please submit via the [Github Issues page](https://github.com/tseemann/iupak/issues)
+Please submit via the [GitHub Issues page](https://github.com/tseemann/iupak/issues)
 
 ## Licence
 
-[GPL v3](https://raw.githubusercontent.com/tseemann/iupak/master/LICENSE)
+[GPL v3](https://raw.githubusercontent.com/tseemann/iupak/main/LICENSE)
 
 ## Author
 
-* [Torsten Seemann](https://tseemann.github.io/)
+[Torsten Seemann](https://tseemann.github.io/)
