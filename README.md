@@ -57,7 +57,17 @@ If you are using [Conda](https://bioconda.github.io/user/install.html)
 % wget https://raw.githubusercontent.com/tseemann/iupak/refs/heads/main/iupak
 % chmod +x iupak
 % iupak -h
-```   
+```
+
+## Options
+
+| Option | Description |
+| --- | --- |
+| `-h` | Show help and exit |
+| `-v` | Print version and exit |
+| `-q` | Quiet mode (suppress warnings) |
+| `-t` | Output full table and exit |
+| `-u` | RNA mode, use `U` instead of `T` |
 
 ## References
 
